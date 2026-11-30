@@ -2339,6 +2339,24 @@
       "exit_time": null,
       "result_r": null,
       "skip_reason": "权益 $0.00 低于下限 $50.0"
+    },
+    {
+      "signal_time": "2026-11-30 11:00 UTC",
+      "signal_ts": 1796036400,
+      "direction": "short",
+      "trigger_price": 59358.7,
+      "sl": 60960.3,
+      "tp": 56155.5,
+      "expires_at": "2026-11-30 15:00 UTC",
+      "expires_ts": 1796050800,
+      "pattern_desc": "看跌反转 (急涨后顶部缠绕)",
+      "status": "skipped",
+      "entry_price": null,
+      "entry_time": null,
+      "exit_price": null,
+      "exit_time": null,
+      "result_r": null,
+      "skip_reason": "权益 $0.00 低于下限 $50.0"
     }
   ],
   "trades": [],
